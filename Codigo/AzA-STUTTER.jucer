@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JUCERPROJECT id="AzaSt1" name="AzA-STUTTER" projectType="audioplug" version="1.0.0"
+              companyName="AZA" useAppConfig="0" addUsingNamespaceToJuceHeader="0"
+              jucerFormatVersion="1" displaySplashScreen="0" cppLanguageStandard="17"
+              pluginName="AzA-STUTTER" pluginDesc="Vocal stutter effect" pluginManufacturer="AZA"
+              pluginManufacturerCode="Azaa" pluginCode="Azst" pluginFormats="buildVST3,buildStandalone"
+              pluginCharacteristicsValue="pluginWantsMidiIn,pluginEditorRequiresKeys"
+              pluginVST3Category="Fx,Delay">
+  <MAINGROUP id="Main01" name="AzA-STUTTER">
+    <GROUP id="{Bd0Kh8}" name="Source">
+      <FILE id="u8jzPd" name="Parameters.cpp" compile="1" resource="0" file="Source/Parameters.cpp"/>
+      <FILE id="e0IgxL" name="Parameters.h" compile="0" resource="0" file="Source/Parameters.h"/>
+      <FILE id="d6Gncf" name="PluginProcessor.cpp" compile="1" resource="0" file="Source/PluginProcessor.cpp"/>
+      <FILE id="BAepfJ" name="PluginProcessor.h" compile="0" resource="0" file="Source/PluginProcessor.h"/>
+    </GROUP>
+    <GROUP id="{mxgJTe}" name="dsp">
+      <FILE id="oOOL8d" name="EffectsChain.cpp" compile="1" resource="0" file="Source/dsp/EffectsChain.cpp"/>
+      <FILE id="KLzdoc" name="EffectsChain.h" compile="0" resource="0" file="Source/dsp/EffectsChain.h"/>
+      <FILE id="J2isAj" name="PitchShifter.h" compile="0" resource="0" file="Source/dsp/PitchShifter.h"/>
+      <FILE id="IhKtJ0" name="StutterEngine.cpp" compile="1" resource="0" file="Source/dsp/StutterEngine.cpp"/>
+      <FILE id="RlgLKO" name="StutterEngine.h" compile="0" resource="0" file="Source/dsp/StutterEngine.h"/>
+    </GROUP>
+    <GROUP id="{IBXuDL}" name="host">
+      <FILE id="KdNnFR" name="HostSync.h" compile="0" resource="0" file="Source/host/HostSync.h"/>
+    </GROUP>
+    <GROUP id="{tHF4vU}" name="presets">
+      <FILE id="7DxtpY" name="PresetManager.cpp" compile="1" resource="0" file="Source/presets/PresetManager.cpp"/>
+      <FILE id="lSXpfK" name="PresetManager.h" compile="0" resource="0" file="Source/presets/PresetManager.h"/>
+    </GROUP>
+    <GROUP id="{8rESQe}" name="ui">
+      <FILE id="CsMehG" name="PluginEditor.cpp" compile="1" resource="0" file="Source/ui/PluginEditor.cpp"/>
+      <FILE id="AkWvj7" name="PluginEditor.h" compile="0" resource="0" file="Source/ui/PluginEditor.h"/>
+      <FILE id="FAc9Qe" name="SettingsPanel.cpp" compile="1" resource="0" file="Source/ui/SettingsPanel.cpp"/>
+      <FILE id="WJKY40" name="SettingsPanel.h" compile="0" resource="0" file="Source/ui/SettingsPanel.h"/>
+      <FILE id="uvSwMF" name="Widgets.cpp" compile="1" resource="0" file="Source/ui/Widgets.cpp"/>
+      <FILE id="LZDe1f" name="Widgets.h" compile="0" resource="0" file="Source/ui/Widgets.h"/>
+    </GROUP>
+    <GROUP id="{i0B3Jr}" name="assets">
+      <FILE id="dUStPK" name="LiberationSans-Bold.ttf" compile="0" resource="1" file="assets/LiberationSans-Bold.ttf"/>
+      <FILE id="R0CsTy" name="LiberationSans-Regular.ttf" compile="0" resource="1" file="assets/LiberationSans-Regular.ttf"/>
+      <FILE id="4Qwb8D" name="boton_off.png" compile="0" resource="1" file="assets/boton_off.png"/>
+      <FILE id="wkNhFd" name="boton_on.png" compile="0" resource="1" file="assets/boton_on.png"/>
+      <FILE id="nXsiVp" name="onda_der.png" compile="0" resource="1" file="assets/onda_der.png"/>
+      <FILE id="zz63Ff" name="onda_izq.png" compile="0" resource="1" file="assets/onda_izq.png"/>
+      <FILE id="kCzJr4" name="panel.png" compile="0" resource="1" file="assets/panel.png"/>
+    </GROUP>
+  </MAINGROUP>
+  <JUCEOPTIONS JUCE_WEB_BROWSER="0" JUCE_USE_CURL="0" JUCE_VST3_CAN_REPLACE_VST2="0"/>
+  <EXPORTFORMATS>
+    <VS2022 targetFolder="Builds/VisualStudio2022">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" useRuntimeLibDLL="0"/>
+        <CONFIGURATION isDebug="0" name="Release" useRuntimeLibDLL="0"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_dsp" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../JUCE/modules"/>
+      </MODULEPATHS>
+    </VS2022>
+  </EXPORTFORMATS>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_plugin_client" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+  </MODULES>
+</JUCERPROJECT>

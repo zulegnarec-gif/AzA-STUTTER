@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio Version 17
+
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "AzA-STUTTER - Standalone Plugin", "AzA-STUTTER_StandalonePlugin.vcxproj", "{904929DA-06DA-1695-9879-154C9EA23F47}"
+	ProjectSection(ProjectDependencies) = postProject
+		{83A59124-F53B-1485-31BF-9D5B29E8C0C0} = {83A59124-F53B-1485-31BF-9D5B29E8C0C0}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "AzA-STUTTER - VST3", "AzA-STUTTER_VST3.vcxproj", "{8C2A5A28-B215-938D-E657-A9433C51D6AC}"
+	ProjectSection(ProjectDependencies) = postProject
+		{83A59124-F53B-1485-31BF-9D5B29E8C0C0} = {83A59124-F53B-1485-31BF-9D5B29E8C0C0}
+		{2D1F89DC-6AD2-183E-5493-C92667C07D5D} = {2D1F89DC-6AD2-183E-5493-C92667C07D5D}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "AzA-STUTTER - Shared Code", "AzA-STUTTER_SharedCode.vcxproj", "{83A59124-F53B-1485-31BF-9D5B29E8C0C0}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "AzA-STUTTER - VST3 Manifest Helper", "AzA-STUTTER_VST3ManifestHelper.vcxproj", "{2D1F89DC-6AD2-183E-5493-C92667C07D5D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8C2A5A28-B215-938D-E657-A9433C51D6AC}.Debug|x64.ActiveCfg = Debug|x64
+		{8C2A5A28-B215-938D-E657-A9433C51D6AC}.Debug|x64.Build.0 = Debug|x64
+		{8C2A5A28-B215-938D-E657-A9433C51D6AC}.Release|x64.ActiveCfg = Release|x64
+		{8C2A5A28-B215-938D-E657-A9433C51D6AC}.Release|x64.Build.0 = Release|x64
+		{904929DA-06DA-1695-9879-154C9EA23F47}.Debug|x64.ActiveCfg = Debug|x64
+		{904929DA-06DA-1695-9879-154C9EA23F47}.Debug|x64.Build.0 = Debug|x64
+		{904929DA-06DA-1695-9879-154C9EA23F47}.Release|x64.ActiveCfg = Release|x64
+		{904929DA-06DA-1695-9879-154C9EA23F47}.Release|x64.Build.0 = Release|x64
+		{83A59124-F53B-1485-31BF-9D5B29E8C0C0}.Debug|x64.ActiveCfg = Debug|x64
+		{83A59124-F53B-1485-31BF-9D5B29E8C0C0}.Debug|x64.Build.0 = Debug|x64
+		{83A59124-F53B-1485-31BF-9D5B29E8C0C0}.Release|x64.ActiveCfg = Release|x64
+		{83A59124-F53B-1485-31BF-9D5B29E8C0C0}.Release|x64.Build.0 = Release|x64
+		{2D1F89DC-6AD2-183E-5493-C92667C07D5D}.Debug|x64.ActiveCfg = Debug|x64
+		{2D1F89DC-6AD2-183E-5493-C92667C07D5D}.Debug|x64.Build.0 = Debug|x64
+		{2D1F89DC-6AD2-183E-5493-C92667C07D5D}.Release|x64.ActiveCfg = Release|x64
+		{2D1F89DC-6AD2-183E-5493-C92667C07D5D}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
