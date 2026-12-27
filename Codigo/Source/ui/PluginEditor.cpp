@@ -63,12 +63,13 @@ AzaCanvas::AzaCanvas (AzaStutterProcessor& p) : proc (p)
     presetBox.onClick = [this]
     {
         juce::PopupMenu m;
-        const auto names = proc.presets.allNames();
+        juce::StringArray names = proc.presets.allNames();
+        juce::Component::SafePointer<AzaCanvas> safe (this);
         for (int i = 0; i < names.size(); ++i)
             m.addItem (i + 1, names[i], true, names[i] == proc.presets.currentName());
         m.setLookAndFeel (&lnf);
         m.showMenuAsync (juce::PopupMenu::Options().withTargetComponent (presetBox).withParentComponent (getParentComponent()),
-                         [safe = juce::Component::SafePointer<AzaCanvas> (this), names] (int r)
+                         [safe, names] (int r)
                          {
                              if (safe != nullptr && r > 0) safe->proc.presets.load (names[r - 1]);
                          });
@@ -140,7 +141,8 @@ void AzaCanvas::paint (juce::Graphics& g)
 
 void AzaCanvas::showMenu()
 {
-    const auto current = proc.presets.currentName();
+    juce::String current = proc.presets.currentName();
+    juce::Component::SafePointer<AzaCanvas> safe (this);
     juce::PopupMenu m;
     m.addSectionHeader ("AzA-STUTTER " JucePlugin_VersionString);
     m.addItem (1, "Guardar preset como...");
@@ -156,7 +158,7 @@ void AzaCanvas::showMenu()
     m.setLookAndFeel (&lnf);
 
     m.showMenuAsync (juce::PopupMenu::Options().withTargetComponent (menu).withParentComponent (getParentComponent()),
-        [safe = juce::Component::SafePointer<AzaCanvas> (this), current] (int r)
+        [safe, current] (int r)
         {
             if (safe == nullptr || r == 0) return;
             auto& c = *safe;
